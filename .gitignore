@@ -1,0 +1,27 @@
+# Build output
+**/.dart_tool/
+**/build/
+**/.idea/
+**/*.iml
+**/android/.gradle/
+**/android/local.properties
+**/.flutter-plugins-dependencies
+*.cache.dill*
+
+# Runtime keylogger logs stay local. Only explicitly reviewed synthetic samples
+# using the sample- prefix may be committed.
+setup/keylogger/Windows/logs/*.log
+!setup/keylogger/Windows/logs/sample-*.log
+
+# Generated keylogger binaries/build output (setup/ template and promoted keylogger/)
+**/keylogger/Windows/*.obj
+**/keylogger/Windows/*.pdb
+setup/keylogger/Windows/*.exe
+
+# Generated release packages
+/apk/*.apk
+/apk/*.aab
+
+# OS noise
+.DS_Store
+Thumbs.db
